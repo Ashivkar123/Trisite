@@ -1,0 +1,63 @@
+@import "../../../common/styles/variables.css";
+
+/* ==========================
+   CATEGORY FILTER
+========================== */
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.filter-btn {
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.filter-btn:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filter-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+/* === DARK MODE === */
+body.dark .filter-btn {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+body.dark .filter-btn:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-primary-light);
+  border-color: var(--color-primary-light);
+}
+
+body.dark .filter-btn.active {
+  background: var(--color-primary-light);
+  color: #fff;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  .filter-btn {
+    flex: 1 1 calc(50% - var(--space-sm));
+    text-align: center;
+  }
+}

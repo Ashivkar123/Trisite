@@ -1,0 +1,47 @@
+/* ==========================
+   LAYOUT STYLES (Design System)
+========================== */
+
+.layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  transition: var(--transition-medium);
+}
+
+/* === Main Content Area === */
+.layout-main {
+  flex: 1;
+  padding: var(--space-lg) var(--space-md);
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* === Optional subtle fade animation for route changes === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === DARK MODE === */
+body.dark .layout-wrapper {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .layout-main {
+    padding: var(--space-md);
+  }
+}

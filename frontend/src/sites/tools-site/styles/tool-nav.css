@@ -1,0 +1,12 @@
+.tool-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.tool-nav .btn {
+  min-width: 140px;
+  text-align: center;
+}

@@ -1,0 +1,79 @@
+/* ===============================
+   FORUM HOME PAGE STYLES
+================================== */
+
+.forum-home {
+  position: relative;
+  padding-bottom: 6rem; /* make space for FAB */
+}
+
+.forum-hero {
+  text-align: center;
+  background: var(--gradient-hero);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-md);
+  color: #fff;
+  margin-bottom: var(--space-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #60a5fa, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.forum-actions {
+  margin-top: var(--space-sm);
+  display: flex;
+  justify-content: center;
+}
+
+/* === Floating Action Button (FAB) === */
+.fab-create-thread {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  color: #fff;
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+.fab-create-thread:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+/* === Dark mode compatibility === */
+body.dark .forum-hero {
+  background: var(--gradient-primary);
+}
+
+body.dark .fab-create-thread {
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  color: #fff;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .forum-hero {
+    padding: var(--space-lg) var(--space-sm);
+  }
+  .fab-create-thread {
+    bottom: 1.2rem;
+    right: 1.2rem;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,7 @@
+.author-page {
+  padding: var(--space-lg) var(--space-md);
+}
+
+.author-page .page-title {
+  color: var(--color-accent);
+}

@@ -1,0 +1,16 @@
+.blog-index {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.page-desc {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.blog-links {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}

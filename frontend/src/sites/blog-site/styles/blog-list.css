@@ -1,0 +1,57 @@
+@import "../../../common/styles/variables.css";
+
+/* ==========================
+   BLOG LIST PAGE
+========================== */
+
+.blog-list-section {
+  padding: var(--space-xl) 0;
+}
+
+.blog-list-header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.blog-list-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.blog-list-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+}
+
+.blog-list-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+/* === DARK MODE === */
+body.dark .blog-list-title {
+  color: var(--color-text-primary);
+}
+
+body.dark .blog-list-subtitle {
+  color: var(--color-text-secondary);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .blog-list-section {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .blog-list-title {
+    font-size: 1.6rem;
+  }
+
+  .blog-list-grid {
+    gap: var(--space-md);
+  }
+}

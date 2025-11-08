@@ -1,0 +1,32 @@
+@import "../../../common/styles/variables.css";
+@import "../../../common/styles/global.css";
+
+/* ==========================
+   BLOG GLOBAL STYLES
+========================== */
+
+.blog-header {
+  border-bottom: 2px solid var(--color-border);
+  margin-bottom: var(--space-xl);
+}
+
+.blog-post-title {
+  color: var(--color-primary-dark);
+}
+
+/* unify card visuals */
+.blog-card {
+  background: var(--color-surface);
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+}
+
+/* global image defaults */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius-sm);
+}

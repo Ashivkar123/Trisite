@@ -1,0 +1,120 @@
+/* =============== THREAD CARD =============== */
+
+.thread-card {
+  display: block;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.thread-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Title */
+.thread-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+
+/* Meta info (author + date) */
+.thread-meta {
+  display: flex;
+  align-items: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.thread-meta .icon {
+  width: 14px;
+  height: 14px;
+  color: #9ca3af;
+}
+
+.thread-meta .dot {
+  color: #9ca3af;
+}
+
+/* Footer section (replies + tags) */
+.thread-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.replies {
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #4b5563;
+  gap: 0.3rem;
+}
+
+.replies .icon {
+  width: 16px;
+  height: 16px;
+  color: #2563eb;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.4rem;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 0.4rem;
+}
+
+/* =============== SKELETON =============== */
+.skeleton {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  background: #fff;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-line {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.skeleton-line.title {
+  width: 80%;
+  height: 16px;
+}
+
+.skeleton-line.small {
+  width: 60%;
+}
+
+.skeleton-line.short {
+  width: 40%;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}

@@ -1,0 +1,98 @@
+/* ==========================
+   BUTTON STYLES (Design System)
+========================== */
+
+button.btn,
+button.btn-outline,
+button.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition-fast);
+  font-family: var(--font-body);
+}
+
+/* === Primary Button === */
+button.btn {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  box-shadow: var(--shadow-xs);
+}
+button.btn:hover {
+  background: var(--color-primary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+button.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* === Outline Button === */
+button.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  padding: 0.55rem 1.15rem;
+}
+button.btn-outline:hover {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+/* === Secondary Button === */
+button.btn-secondary {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+}
+button.btn-secondary:hover {
+  background: var(--color-accent);
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* === Dark Mode === */
+body.dark button.btn {
+  background: var(--color-primary);
+  color: #fff;
+}
+body.dark button.btn-outline {
+  border-color: var(--color-primary-light);
+  color: var(--color-primary-light);
+}
+body.dark button.btn-outline:hover {
+  background: var(--color-primary-light);
+  color: #fff;
+}
+body.dark button.btn-secondary {
+  background: var(--color-accent);
+}
+
+/* === Small Utility Classes (Optional) === */
+.btn-sm {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.btn-lg {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* === Animated Press === */
+button:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,81 @@
+/* ==========================
+   CARD STYLES (Design System)
+========================== */
+
+/* === Base Card === */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-md);
+  transition: var(--transition-medium);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* === Outlined Variant === */
+.card-outlined {
+  background: transparent;
+  border: 1.5px dashed var(--color-border);
+  color: var(--color-text-primary);
+  padding: var(--space-md);
+  transition: var(--transition-medium);
+}
+.card-outlined:hover {
+  background: var(--color-surface-hover);
+  transform: translateY(-2px);
+}
+
+/* === Elevated Variant === */
+.card-elevated {
+  background: var(--color-surface);
+  border: none;
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-lg) var(--space-md);
+  transition: var(--transition-medium);
+}
+.card-elevated:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-glow);
+}
+
+/* === Dark Mode === */
+body.dark .card,
+body.dark .card-elevated {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+
+body.dark .card-outlined {
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+body.dark .card-outlined:hover {
+  background: var(--color-surface-hover);
+}
+
+/* === Optional Utility === */
+.card-center {
+  text-align: center;
+  align-items: center;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .card,
+  .card-outlined,
+  .card-elevated {
+    text-align: left;
+    padding: var(--space-sm);
+  }
+}

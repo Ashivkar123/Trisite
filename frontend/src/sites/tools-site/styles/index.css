@@ -1,0 +1,16 @@
+.tools-index {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.page-desc {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.tools-buttons {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}

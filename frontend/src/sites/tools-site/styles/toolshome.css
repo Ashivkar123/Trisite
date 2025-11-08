@@ -1,0 +1,221 @@
+@import "../../../common/styles/variables.css";
+
+/* ===========================
+   TOOLS HOME STYLES
+=========================== */
+
+.tools-home {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* ===== HERO SECTION ===== */
+.tools-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #2563eb, #9333ea);
+  border-radius: var(--radius-xl);
+  color: #fff;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+  margin-bottom: var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.tools-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 255, 255, 0.2),
+    transparent 70%
+  );
+}
+
+.tools-hero-content {
+  max-width: 640px;
+  margin: 0 auto var(--space-md);
+}
+
+.hero-icon svg {
+  width: 42px;
+  height: 42px;
+  color: #facc15;
+  margin: 0 auto var(--space-xs);
+}
+
+.tools-title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: var(--space-xs);
+}
+
+.tools-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+/* ===== ACTION BUTTONS ===== */
+.tool-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.tool-actions .btn {
+  min-width: 150px;
+  font-weight: 600;
+}
+
+/* ===== SEARCH BAR ===== */
+.tools-search {
+  position: relative;
+  max-width: 420px;
+  margin: var(--space-lg) auto 0;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 2.75rem;
+  border-radius: 9999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: background 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: #dbeafe;
+}
+
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #bfdbfe;
+}
+
+/* ===== FAB (Floating Add Tool Button) ===== */
+.fab-create-blog {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: linear-gradient(90deg, #3b82f6, #10b981);
+  color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  z-index: 999;
+  cursor: pointer;
+}
+
+.fab-create-blog:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.45);
+}
+
+/* ===== DARK MODE ===== */
+body.dark .tools-hero {
+  background: linear-gradient(135deg, #1e3a8a, #7e22ce);
+  box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3);
+}
+
+body.dark .tools-subtitle {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+body.dark .search-input {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e0e7ff;
+}
+
+body.dark .search-input:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .tools-hero {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .tools-title {
+    font-size: 1.8rem;
+  }
+
+  .tools-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .tool-actions {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .fab-create-blog {
+    width: 50px;
+    height: 50px;
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tools-hero {
+  position: relative;
+  z-index: 1;
+}
+
+/* Ensure hero background overlays don't block clicks */
+.tools-hero::before,
+.tools-hero::after {
+  pointer-events: none;
+}
+
+/* Make sure tool-nav buttons stay clickable */
+.tool-nav a,
+.tool-nav button {
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+}
+
+/* Optional: ensure motion divs don't cover anything */
+.tools-hero-content {
+  position: relative;
+  z-index: 3;
+}

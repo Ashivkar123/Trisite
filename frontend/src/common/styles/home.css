@@ -1,0 +1,260 @@
+/* ==========================
+   HOME PAGE (TriSite)
+   Design-System Version
+========================== */
+
+.home-page {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* === HERO SECTION === */
+.hero-section {
+  background: var(--gradient-hero);
+  color: #fff;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 255, 255, 0.15),
+    transparent 70%
+  );
+}
+
+.hero-section h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+  line-height: 1.3;
+}
+
+.hero-section span {
+  color: var(--color-accent);
+}
+
+.hero-section p {
+  max-width: 600px;
+  margin: 0 auto var(--space-md);
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* === HERO BUTTONS === */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem; /* <-- Increased spacing between buttons */
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+}
+
+.hero-buttons .btn {
+  min-width: 160px;
+}
+
+/* === AD SECTION === */
+.ads-section {
+  background: var(--color-surface);
+  border: 1.5px dashed var(--color-border);
+  color: var(--color-text-muted);
+  border-radius: var(--radius-md);
+  margin: var(--space-lg) auto;
+  padding: var(--space-md);
+  text-align: center;
+  max-width: 900px;
+  box-shadow: var(--shadow-xs);
+}
+
+/* === FEATURES SECTION === */
+.features-section {
+  padding: var(--space-xl) var(--space-md);
+  background: var(--color-bg);
+}
+
+.feature-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.feature-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg) var(--space-md);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-medium);
+  text-align: left;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-glow);
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text-primary);
+}
+
+.feature-card p {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-sm);
+}
+
+.feature-card a {
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.feature-card a:hover {
+  text-decoration: underline;
+}
+
+/* === DARK MODE === */
+body.dark .hero-section {
+  background: var(--gradient-primary);
+}
+
+body.dark .feature-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+body.dark .ads-section {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 0.8rem; /* smaller gap for stacked layout */
+  }
+
+  .ads-section {
+    margin: var(--space-md);
+  }
+
+  .feature-card {
+    padding: var(--space-md);
+  }
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   HERO BUTTON STYLES
+=========================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  padding: 0.7rem 1.4rem;
+  border-radius: 0.6rem;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  min-width: 150px;
+}
+
+/* --- Primary Button --- */
+.btn-primary {
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 3px 10px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(147, 51, 234, 0.35);
+}
+
+/* --- Secondary Button --- */
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* --- Outline Button --- */
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* --- Adjust for Dark Mode --- */
+body.dark .btn-outline {
+  border-color: #d1d5db;
+  color: #e5e7eb;
+}
+
+body.dark .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-section {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-buttons a {
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+}
+
+.hero-section::before,
+.hero-section::after {
+  pointer-events: none; /* 👈 Ensure overlay gradients don't block clicks */
+}
+

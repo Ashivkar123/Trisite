@@ -1,0 +1,60 @@
+/* ==========================
+   THEME TOGGLE BUTTON
+========================== */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: var(--shadow-xs);
+  color: var(--color-text-primary);
+  transition: var(--transition-fast);
+}
+
+.theme-toggle:hover {
+  background: var(--color-surface-hover);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
+}
+
+/* === Dark Mode === */
+body.dark .theme-toggle {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+body.dark .theme-toggle:hover {
+  background: var(--color-surface-hover);
+  box-shadow: var(--shadow-glow);
+}
+
+/* === Animated Icon Flip === */
+.theme-icon {
+  display: inline-block;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+.theme-toggle:active .theme-icon {
+  transform: rotate(180deg);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,133 @@
+/* ===========================
+   REPLY CARD STYLES
+=========================== */
+
+.reply-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #3b82f6;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.8rem;
+  transition: all 0.25s ease;
+}
+
+.reply-card:hover {
+  background: #f3f4f6;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Avatar */
+.reply-avatar {
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+  transition: 0.3s;
+}
+
+.reply-card:hover .avatar-img {
+  border-color: #3b82f6;
+}
+
+/* Reply Text Section */
+.reply-content {
+  flex: 1;
+}
+
+.reply-header {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.reply-user {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.reply-time {
+  color: #6b7280;
+  font-size: 0.75rem;
+  margin-left: 0.25rem;
+}
+
+.reply-text {
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ===========================
+   SKELETON
+=========================== */
+.skeleton {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #93c5fd;
+  border-radius: 0.75rem;
+  background: #fff;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-avatar {
+  width: 40px;
+  height: 40px;
+  background: #e5e7eb;
+  border-radius: 50%;
+}
+
+.skeleton-lines {
+  flex: 1;
+}
+
+.skeleton-line {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.skeleton-line.short {
+  width: 70%;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 640px) {
+  .reply-card {
+    padding: 0.75rem;
+  }
+
+  .avatar-img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .reply-text {
+    font-size: 0.85rem;
+  }
+}

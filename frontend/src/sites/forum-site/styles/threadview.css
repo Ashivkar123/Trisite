@@ -1,0 +1,176 @@
+/* ===========================
+   THREAD VIEW STYLES
+=========================== */
+
+.threadview-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: #fff;
+  border-radius: 1rem;
+}
+
+.threadview-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.4rem;
+}
+
+.threadview-meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.threadview-meta .author {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+/* ===========================
+   REPLY LIST
+=========================== */
+.reply-list {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.no-replies {
+  font-size: 0.9rem;
+  color: #6b7280;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid #3b82f6;
+}
+
+/* ===========================
+   REPLY BOX
+=========================== */
+.reply-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.reply-input {
+  width: 100%;
+  resize: none;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.reply-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.reply-input:disabled {
+  background: #f3f4f6;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.reply-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.6rem;
+}
+
+.char-count {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.btn-reply {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-reply:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.btn-reply:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===========================
+   SKELETON LOADER
+=========================== */
+.thread-skeleton {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.skeleton-title {
+  height: 18px;
+  width: 70%;
+  background: #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.skeleton-meta {
+  height: 10px;
+  width: 40%;
+  background: #e5e7eb;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.skeleton-line {
+  height: 12px;
+  width: 90%;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 1.5s infinite;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 640px) {
+  .threadview-container {
+    padding: 1rem;
+  }
+
+  .threadview-title {
+    font-size: 1.3rem;
+  }
+
+  .reply-box {
+    padding: 0.75rem;
+  }
+}

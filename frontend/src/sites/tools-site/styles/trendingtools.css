@@ -1,0 +1,110 @@
+/* ===========================
+   TRENDING TOOLS SECTION
+=========================== */
+
+.trendingtools-section {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+/* ===== Header ===== */
+.trendingtools-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.flame-icon {
+  width: 22px;
+  height: 22px;
+  color: #ef4444;
+}
+
+.trending-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* ===== Grid ===== */
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+/* ===== Card ===== */
+.trending-card {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.trending-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 14px rgba(239, 68, 68, 0.15);
+  border-color: #ef4444;
+}
+
+/* ===== Card Header ===== */
+.trending-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tool-name {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #1f2937;
+}
+
+.badge-hot {
+  font-size: 0.9rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 0.4rem;
+  padding: 0.15rem 0.4rem;
+}
+
+/* ===== Description ===== */
+.tool-desc {
+  color: #4b5563;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 0.75rem;
+  line-height: 1.5;
+}
+
+/* ===== Category Tag ===== */
+.tool-cat {
+  font-size: 0.75rem;
+  color: #374151;
+  background: #f3f4f6;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.4rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+  .trending-title {
+    font-size: 1.1rem;
+  }
+
+  .trending-card {
+    padding: 0.9rem;
+  }
+
+  .tool-name {
+    font-size: 1rem;
+  }
+
+  .tool-desc {
+    font-size: 0.85rem;
+  }
+}

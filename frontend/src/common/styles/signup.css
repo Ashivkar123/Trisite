@@ -1,0 +1,14 @@
+@import "./login.css";
+
+/* Extra polish for signup screen */
+.auth-card {
+  box-shadow: 0 8px 24px rgba(147, 51, 234, 0.15);
+}
+
+.auth-title {
+  color: #4c1d95;
+}
+
+.auth-btn {
+  background: linear-gradient(90deg, #9333ea, #3b82f6);
+}
